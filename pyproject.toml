@@ -6,6 +6,8 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "docling>=2.84.0",
+    "fire>=0.7.1",
     "llama-index>=0.14.19",
     "pydantic-ai>=1.77.0",
+    "pyrosm>=0.6.2",
 ]
